@@ -3,7 +3,7 @@
 Aspect-based **Tamil and Malayalam** summaries of Amazon subscription-box reviews, built without any gold-standard Tamil/Malayalam references.
 
 MSc Computing (AI & NLP) dissertation, Dublin City University.
-Authors: Dakshina Moorthy Ramesh, Aswin Manmathan Sreedharan.
+Authors: Dakshina Moorthy Ramesh, Aswin Manmathan Sreedharan and Vanisri Kirubakaran(Human evaluation)
 Supervisors: Prof. Anya Belz, Dr. Mohammad Saad.
 
 ---
