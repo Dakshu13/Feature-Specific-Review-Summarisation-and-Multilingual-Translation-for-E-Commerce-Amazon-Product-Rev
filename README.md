@@ -1,5 +1,10 @@
 # Feature-Specific Review Summarisation & Multilingual Translation for E-Commerce
 
+## Why we built it
+
+A single star rating hides what shoppers think, and Tamil and Malayalam readers have few tools for this.
+
+
 Aspect-based **Tamil and Malayalam** summaries of Amazon subscription-box reviews, built without any gold-standard Tamil/Malayalam references.
 
 MSc Computing (AI & NLP) dissertation, Dublin City University.
